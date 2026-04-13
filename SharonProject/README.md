@@ -90,7 +90,7 @@ This starts the server on `http://localhost:11434` (default)
 
 ### 1. Clone/Navigate to Project
 ```bash
-cd c:\Users\Denny\Desktop\SharonProject
+cd c:\Users\Sharon\Desktop\SharonProject
 ```
 
 ### 2. Create Virtual Environment
