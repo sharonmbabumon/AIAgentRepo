@@ -1,0 +1,7 @@
+crewai==1.14.1
+crewai-tools>=0.10.0
+python-dotenv~=1.1.1
+ollama>=0.6.1
+requests>=2.32.3,<3
+pydantic~=2.11.9
+litellm==1.30.0
